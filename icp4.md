@@ -1,0 +1,38 @@
+# ICP 4 assignment
+
+***
+PONDURI VENKATESH
+
+CLASS ID : 29
+
+TEAM : 9-2
+
+GITHUB : https://github.com/pondurivenkatesh9/icp4
+
+***
+PARTNER : MAKKENA SUSHMANTH
+
+CLASS ID : 18
+
+WIKI LINK : 
+
+GITHUB LINK : 
+
+***
+
+This wiki purpose is to create an android app which has a login page at first. To log into page user id and password is mandatory. For correct user id and password the page gets log into another page. For every incorrect user id or password there will be loss in number of attempts. Totally there will be 5 attempts and after that the user cannot login the app.
+The picture below shows the login page which is displayed after opening app.
+
+![](https://github.com/pondurivenkatesh9/icp4/blob/master/DOCUMENTATION/login%20page.png)
+
+After login the app displays the translate page as shown. It contains the source language, target language, text to be translated, logout, translate options.  
+
+![](https://github.com/pondurivenkatesh9/icp4/blob/master/DOCUMENTATION/translate%20page.png)
+
+In source language we need enter the language name we are going to provide. In target language we need to provide the language name in which the given text should be converted. Now enter the text to be converted in enter text label and then click on translate. 
+
+![](https://github.com/pondurivenkatesh9/icp4/blob/master/DOCUMENTATION/inputs%20given.png)
+
+Finally we get the translated language as shown below.
+
+![](https://github.com/pondurivenkatesh9/icp4/blob/master/DOCUMENTATION/final%20output.png)
