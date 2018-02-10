@@ -14,9 +14,8 @@ PARTNER : MAKKENA SUSHMANTH
 
 CLASS ID : 18
 
-WIKI LINK : 
+WIKI LINK : https://github.com/sushmanthmakkena/icp4/wiki/icp4
 
-GITHUB LINK : 
 
 ***
 
