@@ -35,3 +35,15 @@ In source language we need enter the language name we are going to provide. In t
 Finally we get the translated language as shown below.
 
 ![](https://github.com/pondurivenkatesh9/icp4/blob/master/DOCUMENTATION/final%20output.png)
+
+## APP CREATION
+
+First we create layouts how the app should look like. This is possible by using android studio and creating a new project in it. The following image shows the layout for login page.
+
+![](https://github.com/pondurivenkatesh9/icp4/blob/master/DOCUMENTATION/Screenshot%20(22).png)
+
+Next new empty activity is created and new layout is designed which we use it for translation of language. Translation page layout may look like as shown below.
+
+![](https://github.com/pondurivenkatesh9/icp4/blob/master/DOCUMENTATION/Screenshot%20(25).png)
+
+Now we write code for app and run them in simulator. If the app runs successfully then android phone is connected to pc and developer options and usb debugging should be kept in on position. Then run the code and select the connected phone and this will install app directly into target android device.
